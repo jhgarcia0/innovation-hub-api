@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(pg_isready -h localhost -p 5432)",
+      "Bash(psql --version)",
+      "PowerShell(Get-Service | Where-Object { $_.DisplayName -match \"postgres|pg\" } | Select-Object Name, Status, DisplayName)",
+      "Bash(docker --version)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\" -ErrorAction SilentlyContinue | Where-Object { $_.Name -match \"postgres\" } | Select-Object Name)",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'postgres',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('CONNECTED'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('FAILED:',e.message\\)\\)\")",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'postgres',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('SENHA: postgres - OK'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('SENHA: postgres - FALHOU:', e.message\\)\\)\")",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'admin',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('SENHA: admin - OK'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('SENHA: admin - FALHOU:', e.message\\)\\)\")",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'postgres',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('OK'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('ERRO COMPLETO:', e.code, e.message\\)\\)\")",
+      "PowerShell(Get-Service | Where-Object { $_.Name -match \"pg\" -or $_.DisplayName -match \"postgres\" } | Select-Object Name, Status, DisplayName)",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'postgres',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('SENHA: postgres - OK'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('ERRO:', e.code, e.message\\)\\)\")",
+      "Bash(node -e \"const { Client } = require\\('pg'\\); const c = new Client\\({host:'localhost',port:5432,user:'postgres',password:'admin',database:'postgres'}\\); c.connect\\(\\).then\\(\\(\\)=>{console.log\\('SENHA: admin - OK'\\);c.end\\(\\)}\\).catch\\(e=>console.log\\('ERRO:', e.code, e.message\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(npm run *)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
